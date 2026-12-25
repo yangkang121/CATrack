@@ -21,10 +21,8 @@ from functools import partial
 # from dynamixer.models.dynamixer import DynaMixerBlock
 # ============================================================================= xyl
 from .hgit.HGINet import HGIT, feature2token, token2feature
-from .mefc.DRSformer_arch import subnet
-from .improve.CMGF import FusionModule
-from .improve.AAAI2026_DPFFEM import FrePromptMoE
-from .improve.AAAI2026_MECM import Memory_Expert_Compensation_Module
+from .improve.AEFM import FrePromptMoE
+
 
 class ODTrack(nn.Module):
     """ This is the base class for MMTrack """
